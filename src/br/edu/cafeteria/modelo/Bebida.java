@@ -12,5 +12,8 @@ public class Bebida extends Produto {
     }
 
     public String getTamanho() { return tamanho; }
+    public void setTamanho(String tamanho) { this.tamanho = tamanho; }
+
     public int getQuantidadeCafeinaMg() { return quantidadeCafeinaMg; }
+    public void setQuantidadeCafeinaMg(int quantidadeCafeinaMg) { this.quantidadeCafeinaMg = quantidadeCafeinaMg; }
 }
